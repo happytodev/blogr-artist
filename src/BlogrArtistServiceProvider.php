@@ -65,7 +65,7 @@ class BlogrArtistServiceProvider extends PackageServiceProvider
         ];
 
         foreach ($pages as $page) {
-            $name = app(\Livewire\Mechanisms\ComponentRegistry::class)->getName($page);
+            $name = \Illuminate\Support\Str::kebab(class_basename($page));
             Livewire::component($name, $page);
         }
     }

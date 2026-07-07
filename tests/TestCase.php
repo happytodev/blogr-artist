@@ -32,6 +32,7 @@ class TestCase extends Orchestra
     protected function getPackageProviders($app)
     {
         return [
+            \Livewire\LivewireServiceProvider::class,
             BlogrServiceProvider::class,
             BlogrArtistServiceProvider::class,
         ];
